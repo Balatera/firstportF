@@ -1,0 +1,77 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Me</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="contact-page">
+  <header>
+    <nav>
+      <h1>Contact me</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="contact">
+    <h2>Get in Touch</h2>
+    <p>If you have any questions or feedback, feel free to reach out using the form below</p>
+
+    <form id="contactForm" action="https://formspree.io/f/mykdlorw" method="POST">
+      <label for="name">Name*</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Email*</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="subject">Subject</label>
+      <input type="text" id="subject" name="subject" />
+
+      <label for="message">Message*</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+
+    <!-- Email -->
+    <p class="contact-note">
+      You can also reach me at:  
+      <strong>cosmosbalami@gamil.com</strong>
+    </p>
+
+    <!-- Phone -->
+    <p class="contact-note">📞 +233 53 282 4869</p>
+
+    <!-- Social Icons -->
+    <div class="social-icons">
+      <a href="https://wa.me/233532824869" target="_blank">
+        <img src="images/whatsapp.jpg" alt="WhatsApp" />
+      </a>
+      <a href="https://instagram.com/_balatera" target="_blank">
+        <img src="images/instagram.jpg" alt="Instagram" />
+      </a>
+      <a href="https://x.com/yawson_cosmos" target="_blank">
+        <img src="images/x.png" alt="Twitter" />
+      </a>
+     <a href="https://www.linkedin.com/in/cosmos-balami-64b9523b1" target="_blank">
+        <img src="images/linkedin.png" alt="LinkedIn" />
+      </a>
+      <a href="https://facebook.com/CosmosBalami" target="_blank">
+        <img src="images/facebook.png" alt="Facebook" />
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Cosmos Yaw Balami| GCTU</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
